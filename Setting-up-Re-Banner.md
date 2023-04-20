@@ -90,7 +90,7 @@ The setup can be broken down into three stages:
      Additionally, you may modify the ban and kick reasons in the same config file.
      
 
-     # DO NOT SET "enable" TO "1" YET.
+      ### DO NOT SET "enable" TO "1" YET.
 
 
      With that, the first step of setting up Re-Banner is complete and you may proceed to the second step.

@@ -3,6 +3,10 @@ Re-Banner's logic can be split into two big sections:
   - Post-connection
 
 
+From my testing in TF2 and CS:GO, default client ConVar values will allow at least some of the fingerprinting logic to occur.
+However, if clients decide to modify several specific ConVar values, Re-Banner won't be able to do anything. This can be the case with custom game config files - some generator websites turn these features off.
+
+
 ***
 # 1. Early connection phase injection
 

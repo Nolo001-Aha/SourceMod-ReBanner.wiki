@@ -46,7 +46,7 @@ Re-Banner's logic can be split into two big sections:
      This is the ideal outcome. Re-Banner grabs the fingerprint and compares it against it's internal records. Any yet unknown information (for example, a new SteamID or IP address) is associated with the fingerprint. After that, Re-Banner checks whether the fingerprint that the client sent is marked as banned - if so, Re-Banner takes action and re-bans the player.
 
   2. The client fails to respond with the fingerprint.
-     This is not ideal, but we still have some hope left. This may happen when clients turn off file querying through a ConVar, or they simply don't have the file (didn't download through FastDownloads or some nefarious reasons). We have two options here:
+     This is not ideal. This may happen when clients turn off file querying through a ConVar, or they simply don't have the file (didn't download through FastDownloads or some nefarious reasons). At this point Re-Banner will be unable to identify players if they change their IP and SteamID to something that Re-Banner has never seen before, but we still have a chance to try and send the fingerprint file to the client. We have two options here:
      
      1. The client is capable of late-downloading files through File Network - this is our chance of placing a fingerprint in their downloads.
         Re-Banner uses File Network to send fingerprints to the client - either an existing one or a new one generated in Step 1.

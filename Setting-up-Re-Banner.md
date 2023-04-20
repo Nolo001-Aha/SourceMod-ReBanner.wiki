@@ -90,7 +90,7 @@ The setup can be broken down into three stages:
      Additionally, you may modify the ban and kick reasons in the same config file.
      
 
-      ### DO NOT SET "enable" TO "1" YET.
+      DO NOT SET "enable" TO "1" YET.
 
 
      With that, the first step of setting up Re-Banner is complete and you may proceed to the second step.
@@ -148,4 +148,4 @@ The setup can be broken down into three stages:
 2. Load the plugin through **sm plugins load rebanner** or by changing the map. The plugin should start up properly.
 
 
-# Congratulations, Re-Banner is installed and fully configured!
+Congratulations, Re-Banner is installed and fully configured!

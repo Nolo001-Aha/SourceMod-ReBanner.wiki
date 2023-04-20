@@ -147,5 +147,8 @@ The setup can be broken down into three stages:
 
 2. Load the plugin through **sm plugins load rebanner** or by changing the map. The plugin should start up properly.
 
+***
 
-Congratulations, Re-Banner is installed and fully configured!
+3. Set **rb_log_level** server ConVar to 3 (sm_cvar rb_log_level 3) and join your server. If everything is set up properly, you should see the fingerprint file in your game's downloads. If that's the case, Congratulations, Re-Banner is installed and fully configured!
+
+   If something is wrong, please check addons/sourcemod/logs/rebanner.log and your error logs. If something doesn't seem right, please open an Issue here.

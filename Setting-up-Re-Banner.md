@@ -132,7 +132,7 @@ The setup can be broken down into three stages:
    For example: http://fastdl.server.com/csgo/serve.php?id=123456789&url=/materials/models/texture.vmt
 
 
-   Open http://SERVER.COM/GAME/serve.php?id=123456789%url=/PATH in your browser (don't forget the slash before PATH!).
+   Open http://SERVER.COM/GAME/serve.php?id=123456789&url=/PATH in your browser (don't forget the slash before PATH!).
 
    If everything is set up correctly, your browser should download your fingerprint file and it's contents should be 123456789.
 

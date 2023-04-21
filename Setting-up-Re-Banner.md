@@ -72,7 +72,7 @@ The setup can be broken down into three stages:
 
    If the fingerprint path is the default one, this means that Re-Banner failed to find a suitable fingerprint location automatically. In this case you need to pick your own location, something that will be hard to distinguish from genuine server content.
 
-   You may choose any file path you like, **as long as it is located under any of the following directories and as long as the path actually exists on the server** (you may create it through your FTP manager manually):
+   You may choose any file path you like, **as long as it is located under any of the following directories and AS LONG AS THE PATH ACTUALLY EXISTS ON YOUR SERVER** (you may create it through your FTP manager manually. For example, for path materials/models/testing/test.vmt you'd have to make sure that in your server's game folder the path materials/models/testing/ should exist too):
 
    **materials**
 

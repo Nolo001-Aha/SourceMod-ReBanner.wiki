@@ -145,7 +145,11 @@ The setup can be broken down into three stages:
 
 ***
 
-2. Load the plugin through **sm plugins load rebanner** or by changing the map. The plugin should start up properly.
+2. Confirm that sv_downloadurl server ConVar contains your actual FastDownload address (for example, "http://server.com/tf") and that it is set in your server.cfg file.
+
+***
+
+3. Load the plugin through **sm plugins load rebanner** or by changing the map. The plugin should start up properly.
 
 ***
 

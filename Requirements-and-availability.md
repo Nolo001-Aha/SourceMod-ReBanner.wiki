@@ -30,6 +30,6 @@ Re-Banner was tested in the following environments:
 
 # Plugin compatibility
 
-Re-Banner should generally be able co-exist with other plugins pretty well.
+Re-Banner should generally be able to co-exist with other plugins.
 
 Be careful when combining Re-Banner with plugins that modify sv_downloadurl or with custom FastDownloads solutions. Refer to the Plugin Logic and the FastDownloads logic sections for more information.

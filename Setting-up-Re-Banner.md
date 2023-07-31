@@ -68,7 +68,8 @@ The setup can be broken down into three stages:
 	        "enable"			"0"
           }
 
-   The **"fingerprint path"** Key will either be the default value (**materials/models/texture.vmt**) or something else.
+   The **"fingerprint path"** Key will either be the default value (**materials/models/texture.vmt**) or something else. <br />
+   **N.B.!:** This path is RELATIVE to the server's folder, not an absolute OS path.
 
    If the fingerprint path is the default one, this means that Re-Banner failed to find a suitable fingerprint location automatically. In this case you need to pick your own location, something that will be hard to distinguish from genuine server content.
 
